@@ -1,0 +1,5 @@
+aws_region    = "us-east-1"
+ami_id        = "REPLACE_WITH_VALID_AMI_ID"
+instance_type = "t3.micro"
+key_name      = "REPLACE_WITH_EXISTING_KEY_PAIR_NAME"
+ssh_cidr      = "REPLACE_WITH_YOUR_PUBLIC_IP/32"
