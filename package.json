@@ -1,14 +1,14 @@
-
 {
-  "name": "ci-node-demo",
+  "name": "lastname-node-ci",
   "version": "1.0.0",
-  "description": "Node.js CI/CD demo",
+  "description": "Practical work 9 - Node.js, Docker and PostgreSQL",
   "main": "index.js",
   "scripts": {
-    "build": "mkdir -p dist && echo '<h1>Hello CI/CD from Render!</h1>' > dist/index.html",
-    "start": "node index.js"
+    "start": "node index.js",
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').writeFileSync('dist/index.html','Node.js Docker application')\"",
+    "test": "node --check index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
 }
